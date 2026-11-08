@@ -1,0 +1,2 @@
+h2>=4.0      # attack clients (HTTP/2 cleartext SBI client)
+# tshark (Wireshark CLI) and tcpdump must be on PATH for capture and processing.
